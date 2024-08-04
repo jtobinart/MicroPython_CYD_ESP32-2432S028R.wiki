@@ -2,9 +2,9 @@
 
 This higher-level library allows MicroPython users to easily access all the features of the ESP32-2432S028R, more commonly known as the Cheap Yellow Display (CYD). There are many boards labeled ESP32-2432S028R, and they are not all built the same. The most common difference is the display orientation. Luckily there is a quick fix for that when you implement the _CYD() Class_.
 
-* Implementation
-* Pinouts
-* CYD Class Functions
+* [Implementation](https://github.com/jtobinart/MicroPython_CYD_ESP32-2432S028R/wiki/Home/_edit#implementation)
+* [Pinouts]https://github.com/jtobinart/MicroPython_CYD_ESP32-2432S028R/wiki/Home/_edit#pinouts)
+* [CYD Class Functions](https://github.com/jtobinart/MicroPython_CYD_ESP32-2432S028R/wiki/Home/_edit#cyd-class-functions)
 
 
 ## Implementation
